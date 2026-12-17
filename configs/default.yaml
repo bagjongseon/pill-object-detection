@@ -1,0 +1,21 @@
+# 팀 프로젝트를 참고한 시작 설정. 신규 학습 결과가 아님.
+model:
+  family: yolo11
+  size: m
+  checkpoint: null  # 상대 경로는 이 YAML 파일의 위치를 기준으로 해석
+
+image_size: 1280
+train:
+  batch_size: 16
+  epochs: 80
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  optimizer: AdamW
+  seed: 42
+  mosaic: 1.0
+  degrees: 15.0
+
+inference:
+  confidence: 0.25
+  max_detections: 4
+  tta: false

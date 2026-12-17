@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img">
+<title>정규화된 가상 박스의 오른쪽 경계 비교</title>
+<rect width="1000" height="300" fill="white"/>
+<g font-family="Malgun Gothic, Noto Sans KR, sans-serif" text-anchor="middle" font-size="22" fill="#11283F">
+<g transform="translate(0 0)">
+<text x="250" y="40" font-weight="bold">정상 · 네 변이 모두 영역 안에 위치</text>
+<rect x="50" y="65" width="400" height="150" fill="#f3f7fb" stroke="#465e73"/>
+<rect x="90" y="110" width="120" height="60" fill="#d2efe8" stroke="#00786d" stroke-width="3"/>
+<path d="M450 60V220" stroke="#11283f" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="50" y="240" font-size="18">0</text><text x="450" y="240" font-size="18">1</text>
+<text x="250" y="278" fill="#00786d" font-weight="bold">0.25 + 0.30 / 2 = 0.40</text></g>
+<g transform="translate(500 0)">
+<text x="250" y="40" font-weight="bold">오류 · 이미지 밖으로 0.05 초과</text>
+<rect x="50" y="65" width="400" height="150" fill="#f3f7fb" stroke="#465e73"/>
+<rect x="350" y="110" width="120" height="60" fill="#fce0d5" stroke="#a33f22" stroke-width="3"/>
+<path d="M450 60V220" stroke="#11283f" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="50" y="240" font-size="18">0</text><text x="450" y="240" font-size="18">1</text>
+<text x="250" y="278" fill="#a33f22" font-weight="bold">0.90 + 0.30 / 2 = 1.05</text></g>
+</g></svg>

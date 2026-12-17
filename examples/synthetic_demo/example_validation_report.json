@@ -1,0 +1,71 @@
+{
+  "input_format": "synthetic-v1",
+  "total": 9,
+  "valid": 8,
+  "excluded": 1,
+  "error_count": 1,
+  "errors_by_type": {
+    "invalid_box": 1
+  },
+  "records": [
+    {
+      "source_index": 0,
+      "image_id": "demo_0",
+      "errors": [],
+      "accepted": true
+    },
+    {
+      "source_index": 1,
+      "image_id": "demo_1",
+      "errors": [],
+      "accepted": true
+    },
+    {
+      "source_index": 2,
+      "image_id": "demo_2",
+      "errors": [],
+      "accepted": true
+    },
+    {
+      "source_index": 3,
+      "image_id": "demo_3",
+      "errors": [],
+      "accepted": true
+    },
+    {
+      "source_index": 4,
+      "image_id": "demo_4",
+      "errors": [],
+      "accepted": true
+    },
+    {
+      "source_index": 5,
+      "image_id": "demo_5",
+      "errors": [],
+      "accepted": true
+    },
+    {
+      "source_index": 6,
+      "image_id": "demo_6",
+      "errors": [],
+      "accepted": true
+    },
+    {
+      "source_index": 7,
+      "image_id": "demo_7",
+      "errors": [],
+      "accepted": true
+    },
+    {
+      "source_index": 8,
+      "image_id": "demo_invalid",
+      "errors": [
+        {
+          "kind": "invalid_box",
+          "detail": "annotations[0] 시작 좌표는 음수일 수 없습니다."
+        }
+      ],
+      "accepted": false
+    }
+  ]
+}

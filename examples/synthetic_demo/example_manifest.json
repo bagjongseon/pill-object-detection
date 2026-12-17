@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "val_ratio": 0.25,
+  "train_count": 6,
+  "val_count": 2,
+  "train": [
+    "demo_6",
+    "demo_7",
+    "demo_2",
+    "demo_5",
+    "demo_0",
+    "demo_1"
+  ],
+  "val": [
+    "demo_3",
+    "demo_4"
+  ]
+}

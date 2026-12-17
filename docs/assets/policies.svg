@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img">
+<title>동일한 가상 예측을 처리하는 두 정책</title>
+<rect width="1000" height="300" fill="white"/>
+<g font-family="Malgun Gothic, Noto Sans KR, sans-serif" text-anchor="middle" font-size="22" fill="#11283F">
+<text x="500" y="40" font-weight="bold">가상 예측 6건 · 첫 이미지 5건, 두 번째 이미지 1건 · 이미지당 상한 4건</text><g transform="translate(0 0)">
+<rect x="25" y="70" width="450" height="210" rx="10" fill="#f3f7fb"/>
+<text x="250" y="111" font-weight="bold" fill="#a33f22">Strict · 상한 초과 감지</text>
+<rect x="63" y="136" width="62" height="44" rx="4" fill="#a33f22"/><text x="94" y="166" fill="white">0.9</text><rect x="141" y="136" width="62" height="44" rx="4" fill="#a33f22"/><text x="172" y="166" fill="white">0.8</text><rect x="219" y="136" width="62" height="44" rx="4" fill="#a33f22"/><text x="250" y="166" fill="white">0.7</text><rect x="297" y="136" width="62" height="44" rx="4" fill="#a33f22"/><text x="328" y="166" fill="white">0.6</text><rect x="375" y="136" width="62" height="44" rx="4" fill="#a33f22"/><text x="406" y="166" fill="white">0.5</text>
+<text x="250" y="218" font-size="19">첫 이미지에서 5건 확인</text>
+<text x="250" y="257" font-weight="bold">CSV 생성 차단 · 실패 기록</text></g>
+<g transform="translate(500 0)">
+<rect x="25" y="70" width="450" height="210" rx="10" fill="#f3f7fb"/>
+<text x="250" y="111" font-weight="bold" fill="#00786d">Top-K · 점수 순으로 선택</text>
+<rect x="63" y="136" width="62" height="44" rx="4" fill="#00786d"/><text x="94" y="166" fill="white">0.9</text><rect x="141" y="136" width="62" height="44" rx="4" fill="#00786d"/><text x="172" y="166" fill="white">0.8</text><rect x="219" y="136" width="62" height="44" rx="4" fill="#00786d"/><text x="250" y="166" fill="white">0.7</text><rect x="297" y="136" width="62" height="44" rx="4" fill="#00786d"/><text x="328" y="166" fill="white">0.6</text><rect x="375" y="136" width="62" height="44" rx="4" fill="#566577"/><text x="406" y="166" fill="white">0.5</text>
+<text x="250" y="218" font-size="19">첫 이미지에서 0.5 제외</text>
+<text x="250" y="257" font-weight="bold">CSV 저장 · 총 5건</text></g>
+</g></svg>

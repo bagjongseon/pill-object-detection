@@ -1,0 +1,4 @@
+annotation_id,image_id,category_id,bbox_x,bbox_y,bbox_w,bbox_h,score
+1,demo_3,10,0.5,2,8.5,10,0.9
+2,demo_3,50,15.5,2,8.5,10,0.8
+3,demo_4,10,0.5,2,8.5,10,0.9
